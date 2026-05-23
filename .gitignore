@@ -8,3 +8,5 @@ __pycache__/
 local.db
 .obsidian/
 .trash/
+test_docker_fastapi/
+.venv/
